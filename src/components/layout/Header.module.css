@@ -1,0 +1,13 @@
+/* src/components/layout/Header.module.css */
+
+/* Estilos para la primera parte del nombre, "Hygie" */
+.hygieText {
+  color: #00AEEF;
+  font-weight: bold; /* El logo original se ve con texto grueso */
+}
+
+/* Estilos para la segunda parte del nombre, "Xpress" */
+.xpressText {
+  color: #00A79D;
+  font-weight: bold;
+}
